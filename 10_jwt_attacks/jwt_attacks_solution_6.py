@@ -108,9 +108,7 @@ class JWTAttackExploit:
 
 
 def main():
-    parser = argparse.ArgumentParser(
-        description="Lab: JWT authentication bypass via kid header path traversal"
-    )
+    parser = argparse.ArgumentParser(description="Lab: JWT authentication bypass via kid header path traversal")
     parser.add_argument("-t", "--target", required=True, help="Target URL (e.g. https://xxx.web-security-academy.net)")
     parser.add_argument("-u", "--username", required=True, help="Valid username (wiener)")
     parser.add_argument("-p", "--password", required=True, help="Valid password (peter)")
