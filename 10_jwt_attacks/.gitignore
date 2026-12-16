@@ -1,0 +1,24 @@
+﻿# .gitignore
+rsa_sign2n/standalone/venv/
+rsa_sign2n/**/__pycache__/
+rsa_sign2n/**/*.pyc
+
+# Tool outputs (PEM files từ jwt_forgery.py)
+rsa_sign2n/standalone/*.pem
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Venv
+venv/
+rsa_sign2n/standalone/venv/
+
+# Tool outputs (PEM files từ jwt_forgery.py)
+rsa_sign2n/standalone/*.pem
+rsa_sign2n/standalone/*.pem.tmp
+
+# Build artifacts
+rsa_sign2n/standalone/build/
+rsa_sign2n/standalone/*.egg-info/
+rsa_sign2n/standalone/dist/

