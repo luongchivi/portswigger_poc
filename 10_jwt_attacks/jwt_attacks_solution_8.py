@@ -132,11 +132,11 @@ class JWTAttackExploit:
 
 
 def main():
-    parser = argparse.ArgumentParser()
-    parser.add_argument("-t", "--target", required=True)
-    parser.add_argument("-u", "--username", required=True)
-    parser.add_argument("-p", "--password", required=True)
-    parser.add_argument("--proxy", default=None)
+    parser = argparse.ArgumentParser(description="Lab: JWT authentication bypass via algorithm confusion with no exposed key")
+    parser.add_argument("-t", "--target", required=True, help="Target URL (e.g. https://xxx.web-security-academy.net)")
+    parser.add_argument("-u", "--username", required=True, help="Valid username (wiener)")
+    parser.add_argument("-p", "--password", required=True, help="Valid password (peter)")
+    parser.add_argument("--proxy", default=None, help="Proxy URL (e.g. http://127.0.0.1:8080)")
     parser.add_argument("--tool-dir", default=os.path.join(os.path.dirname(__file__), "rsa_sign2n", "standalone"), help="Đường dẫn tới thư mục chứa jwt_forgery.py")
     parser.add_argument("--cleanup", action="store_true", help="Xóa file PEM sau khi chạy xong")
     args = parser.parse_args()
