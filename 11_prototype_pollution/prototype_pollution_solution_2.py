@@ -9,10 +9,10 @@ class PrototypePollutionExploit:
     def __init__(self, target_url, proxy=None):
         self.url = target_url.rstrip('/')
         self.session = httpx.Client(
-            http2=True, 
-            timeout=30, 
-            verify=False, 
-            proxy=proxy, 
+            http2=True,
+            timeout=30,
+            verify=False,
+            proxy=proxy,
             follow_redirects=True
         )
 
