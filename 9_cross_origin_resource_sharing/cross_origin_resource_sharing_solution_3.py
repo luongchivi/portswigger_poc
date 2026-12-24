@@ -81,7 +81,7 @@ class CrossOriginResourceSharingExploit:
         """
         1 regex duy nhất:
           1) apikey%22%3A%20%22KEY%22   (encode hoàn toàn)
-          2) apikey%22:%20%22KEY%22     (dấu ':' không encode — log thực tế)
+          2) apikey%22:%20%22KEY%22     (dấu ':' không encode - log thực tế)
           3) "apikey": "KEY"            (JSON thô)
           4) apikey=KEY / apikey: KEY   (query thô)
         """

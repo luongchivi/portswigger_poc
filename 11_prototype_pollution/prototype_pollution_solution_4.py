@@ -118,7 +118,7 @@ def main():
 
     print("\n[*] STEP 7: Check exploit server log (victim accessed /exploit/)")
     if exploit.check_exploit_log():
-        print("[+] Victim accessed /exploit/ — payload delivered")
+        print("[+] Victim accessed /exploit/ - payload delivered")
     else:
         print("[!] Victim has not accessed /exploit/ yet")
 
@@ -126,7 +126,7 @@ def main():
     if exploit.check_solved():
         print("[+] Solved lab!")
     else:
-        print("[!] check_solved() failed — likely no session cookie (expected)")
+        print("[!] check_solved() failed - likely no session cookie (expected)")
         print(f"    Target hash URL: {hash_url}")
         print(f"    Exploit server: {exploit.exploit_server}/exploit")
 

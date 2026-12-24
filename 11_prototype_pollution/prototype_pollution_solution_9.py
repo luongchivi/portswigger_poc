@@ -128,7 +128,7 @@ def main():
     if exploit.check_solved():
         print("[+] Solved lab!")
     else:
-        print("[!] check_solved() failed — likely no session cookie (expected)")
+        print("[!] check_solved() failed - likely no session cookie (expected)")
         print(f"    Open in browser: {exploit.url}")
 
 
